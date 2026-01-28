@@ -1,0 +1,23 @@
+const WORDS_K = [
+  { word: "keen", pronounce: "কিন", meaning: "আগ্রহী / তীক্ষ্ণ" },
+  { word: "keep", pronounce: "কিপ", meaning: "রাখা / বজায় রাখা" },
+  { word: "key", pronounce: "কি", meaning: "চাবি / গুরুত্বপূর্ণ" },
+  { word: "kick", pronounce: "কিক", meaning: "লাথি মারা" },
+  { word: "kid", pronounce: "কিড", meaning: "শিশু / মজা করা" },
+  { word: "kill", pronounce: "কিল", meaning: "হত্যা করা" },
+  { word: "kind", pronounce: "কাইন্ড", meaning: "দয়ালু / প্রকার" },
+  { word: "kitchen", pronounce: "কিচেন", meaning: "রান্নাঘর" },
+  { word: "knee", pronounce: "নি", meaning: "হাঁটু" },
+  { word: "knife", pronounce: "নাইফ", meaning: "ছুরি" },
+  { word: "knock", pronounce: "নক", meaning: "দরজায় টোকা দেওয়া" },
+  { word: "know", pronounce: "নো", meaning: "জানা" },
+  { word: "knowledge", pronounce: "নলেজ", meaning: "জ্ঞান" },
+  { word: "known", pronounce: "নোন", meaning: "পরিচিত" },
+  { word: "keep up", pronounce: "কিপ আপ", meaning: "তাল মিলিয়ে চলা" },
+  { word: "kick off", pronounce: "কিক অফ", meaning: "শুরু করা" },
+  { word: "key point", pronounce: "কি পয়েন্ট", meaning: "গুরুত্বপূর্ণ বিষয়" },
+  { word: "kindly", pronounce: "কাইন্ডলি", meaning: "দয়া করে" },
+  { word: "killer", pronounce: "কিলার", meaning: "হত্যাকারী" },
+  { word: "kidnap", pronounce: "কিডন্যাপ", meaning: "অপহরণ করা" },
+];
+export default WORDS_K;
