@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from "react";
 import WORDS_A from "./assets/A_Word.js";
 import WORDS_B from "./assets/B_Word.js";
@@ -80,7 +79,7 @@ function App() {
     if (selectedLetter) {
       localStorage.setItem(
         "spellingProgress",
-        JSON.stringify({ letter: selectedLetter, index: currentWordIndex })
+        JSON.stringify({ letter: selectedLetter, index: currentWordIndex }),
       );
     }
   }, [selectedLetter, currentWordIndex]);
@@ -141,7 +140,7 @@ function App() {
   if (!selectedLetter) {
     return (
       <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
-        <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12 max-w-2xl w-full">
+        <div className="bg-white rounded-3xl shadow-2xl  md:p-12 max-w-2xl w-full">
           {/* Header */}
           <div className="flex items-center justify-center mb-8">
             <div className="bg-blue-600 rounded-2xl p-3 mr-4">
@@ -199,7 +198,7 @@ function App() {
   // Practice Screen
   return (
     <div className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100 flex items-center justify-center p-4">
-      <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12 max-w-2xl w-full">
+      <div className="bg-white rounded-3xl shadow-2xl p-4 md:p-12 max-w-2xl w-full">
         {/* Header */}
         <div className="flex items-center justify-center mb-6">
           <div className="bg-blue-600 rounded-2xl p-3 mr-4">
@@ -257,7 +256,7 @@ function App() {
         </div>
 
         {/* Main Card */}
-        <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-8 mt-8">
+        <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-2xl p-3 mt-8">
           <p className="text-gray-600 text-center mb-4 uppercase tracking-wide text-sm font-semibold">
             Spell This Word
           </p>
